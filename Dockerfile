@@ -1,4 +1,4 @@
-FROM        alpine:3.24.1
+FROM        alpine:3.25.1
 
 LABEL       org.opencontainers.image.source="https://github.com/ksurl/docker-baseimage-alpine"
 
